@@ -269,3 +269,21 @@ html[dir=rtl] .tp-h,html[dir=rtl] .tp-lead,html[dir=rtl] .tp-sec .eyebrow{text-a
 .bk-btn.soon{background:rgba(255,255,255,.06);color:var(--mut);border:1px dashed var(--line);box-shadow:none;cursor:default;pointer-events:none;opacity:.9}.bk-btn.soon:hover{transform:none;filter:none}
 .ar-name{margin-top:.2rem;color:var(--mut);font-size:.95rem}
 .pay.icons{display:flex;flex-wrap:wrap;gap:.6rem}.pay.icons li{flex-direction:column;align-items:center;justify-content:center;gap:.35rem;min-width:92px;flex:1 1 92px;text-align:center}.pay.icons .pi{display:inline-flex;color:var(--acc)}.pay.icons li span{color:#fff;font-size:.85rem}.pnote{margin:.6rem 0 0;font-size:.85rem;color:var(--mut)}
+
+
+
+/* 2026-11-28 professional pass */
+#net,.glare,.hero-photo .chip{display:none}
+.aurora{display:block;background:radial-gradient(60vw 55vw at 8% -12%,rgba(124,92,255,.10),transparent 70%),radial-gradient(48vw 45vw at 96% 6%,rgba(12,108,255,.07),transparent 70%)}
+.aurora i{display:none}
+.card,.soc,.timeline li,.vid{border-radius:14px}
+.soc{padding:1.5rem}
+.soc:hover{box-shadow:none;border-color:rgba(255,255,255,.22)}
+.soc em{color:var(--mut)}
+.chan-card{display:flex;gap:1.6rem;align-items:center;margin-top:2rem;padding:2rem;border-radius:16px;border:1px solid var(--line);background:linear-gradient(120deg,rgba(124,92,255,.09),rgba(255,255,255,.02))}
+.chan-mark{flex:none;display:grid;place-items:center;width:96px;height:96px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line);font-weight:800;font-size:1.3rem;line-height:1.15;text-align:center;letter-spacing:-.02em}
+.chan-mark span{display:block;color:var(--acc);font-size:.9rem}
+.chan-body h3{margin:0 0 .35rem}
+.chan-body h3 span{font-weight:500;opacity:.6;font-size:.85em;margin-inline-start:.4rem}
+.chan-body p{color:var(--mut);margin:0 0 1.1rem;max-width:60ch}
+@media(max-width:640px){.chan-card{flex-direction:column;align-items:flex-start}.chan-mark{width:76px;height:76px;font-size:1.1rem}}
